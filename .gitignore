@@ -1,0 +1,9 @@
+# Build artefacts
+target/
+cpp/cpp
+cpp/cpp_asan
+*.o
+*.dSYM/
+
+# macOS
+.DS_Store
